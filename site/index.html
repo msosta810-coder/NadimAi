@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#12111b">
+    <title>Nadeem for Android</title>
+    <link rel="icon" href="./icon.png" type="image/png">
+    <style>
+      @font-face {
+        font-family: "IBM Plex Sans Arabic";
+        src: url("./ibm-plex-sans-arabic.ttf") format("truetype");
+        font-display: swap;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        min-height: 100svh;
+        background: #12111b;
+        color: #f4efff;
+        font: 1rem/1.55 "IBM Plex Sans Arabic", sans-serif;
+      }
+
+      main {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(14rem, .68fr);
+        align-items: center;
+        gap: clamp(2rem, 6vw, 6rem);
+        width: min(62rem, 100% - 3rem);
+        min-height: 100svh;
+        margin: auto;
+        padding-block: 3rem;
+      }
+
+      .brand { margin: 0; color: #ccb9fc; font-size: 1.35rem; }
+
+      h1 {
+        max-width: 11ch;
+        margin: .15em 0 .24em;
+        font-size: clamp(3rem, 7vw, 6.2rem);
+        line-height: .98;
+        letter-spacing: -.055em;
+      }
+
+      .download {
+        display: inline-flex;
+        align-items: center;
+        gap: .65rem;
+        min-height: 3.3rem;
+        padding: .65rem 1.4rem;
+        border-radius: .65rem;
+        background: #d6c3ff;
+        color: #241438;
+        font-weight: bold;
+        text-decoration: none;
+      }
+
+      .download:hover { background: #e5d9ff; }
+      .download:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+      .details { margin: .75rem 0 0; color: #cdbfe3; }
+      .instructions { max-width: 32ch; margin: 1.5rem 0 0; color: #cdbfe3; }
+
+      .art {
+        display: grid;
+        place-items: center;
+        min-height: 21rem;
+        border: 1px solid #44335e;
+        border-radius: 1.4rem;
+        background: radial-gradient(ellipse at 58% 40%, #382858, #1e192b 72%);
+      }
+
+      .art img {
+        display: block;
+        width: min(12rem, 70%);
+        height: auto;
+        border-radius: 22%;
+        box-shadow: 0 16px 32px #0e0a18a6;
+      }
+
+      @media (max-width: 42rem) {
+        main { grid-template-columns: 1fr; min-height: auto; }
+        .art { min-height: 11rem; }
+        .art img { width: 7rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section aria-labelledby="title">
+        <p class="brand" lang="ar">نديم</p>
+        <h1 id="title">Nadeem for Android</h1>
+        <a class="download" href="./nadeem-debug.apk" download>
+          <span aria-hidden="true">↓</span> Download APK
+        </a>
+        <p class="details">Android 7.0 or later · Debug build</p>
+        <p class="instructions">Open the downloaded APK on your Android device and follow the installation prompts.</p>
+      </section>
+      <div class="art" aria-hidden="true">
+        <img src="./icon.png" alt="" width="192" height="192">
+      </div>
+    </main>
+  </body>
+</html>

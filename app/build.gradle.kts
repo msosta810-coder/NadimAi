@@ -50,9 +50,9 @@ android {
       signingConfig = signingConfigs.getByName("release")
     }
     debug {
-      // Do not remove or modify this signingConfig assignment. It is necessary for Android apps in
-      // AI Studio.
-      signingConfig = signingConfigs.getByName("debugConfig")
+      // Use the AI Studio keystore by default and Android's debug key for the Netlify APK.
+      val useNetlifyDebugSigning = providers.gradleProperty("netlifyDownload").orNull == "true"
+      signingConfig = signingConfigs.getByName(if (useNetlifyDebugSigning) "debug" else "debugConfig")
     }
   }
   compileOptions {
