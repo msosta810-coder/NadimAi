@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">نديم</string>
+    <string name="assistant_subtitle">مساعدك الصوتي الذكي</string>
+
+    <!-- Voice Assistant States -->
+    <string name="status_idle">جاهز لمساعدتك</string>
+    <string name="status_idle_hint">اكتب أمرك بالأسفل أو استخدم المايك اختيارياً</string>
+    <string name="status_listening">أستمع إليك</string>
+    <string name="status_continuous_listening">استماع متواصل بالعربية المصرية…</string>
+    <string name="status_processing">بنفذ…</string>
+    <string name="status_speaking">نديم يتحدث…</string>
+    <string name="status_error">حدث خطأ، حاول مرة أخرى</string>
+
+    <!-- Controls & Inputs -->
+    <string name="input_placeholder">اسأل نديم أي شيء…</string>
+    <string name="send_command">إرسال</string>
+    <string name="mic_optional_label">مايك (اختياري)</string>
+    <string name="mic_test_button">جرب المايك</string>
+    <string name="mic_testing">جاري اختبار المايك…</string>
+    <string name="mic_test_retry">اختبار تاني</string>
+    <string name="mic_start">ابدأ التحدث</string>
+    <string name="mic_stop">إيقاف الاستماع</string>
+    <string name="clarify_execute">نفّذ ده</string>
+    <string name="clarify_edit">عدّل النص</string>
+    <string name="clarify_retry">أعد التحدث</string>
+    <string name="voice_on">الصوت مفعل</string>
+    <string name="voice_off">الصوت مكتوم</string>
+    <string name="open_tasks">المهام</string>
+    <string name="open_history">السجل والأوامر</string>
+    <string name="back">رجوع</string>
+
+    <!-- Home Sections -->
+    <string name="my_tasks_today">مهامي اليوم</string>
+    <string name="view_all">عرض الكل</string>
+    <string name="quick_commands">أوامر سريعة</string>
+    <string name="add_task">إضافة مهمة</string>
+    <string name="empty_tasks_title">لا توجد مهام لليوم</string>
+    <string name="empty_tasks_hint">قل لنديم: أضف مهمة شراء طلبات البيت، أو اضغط + لإضافة مهمة جديدة.</string>
+
+    <!-- Quick Chips -->
+    <string name="chip_whatsapp">واتساب</string>
+    <string name="chip_alarm">منبه</string>
+    <string name="chip_camera">الكاميرا</string>
+    <string name="chip_gallery">المعرض</string>
+    <string name="chip_youtube">يوتيوب</string>
+    <string name="chip_maps">الخرائط</string>
+    <string name="chip_facebook">فيسبوك</string>
+    <string name="chip_translate">ترجمة</string>
+    <string name="chip_post">كتابة بوست</string>
+
+    <!-- Actions & Reply Card -->
+    <string name="copy">نسخ</string>
+    <string name="copied">تم النسخ</string>
+    <string name="share">مشاركة</string>
+    <string name="speak_again">قراءة صوتية</string>
+    <string name="dismiss">إخفاء</string>
+    <string name="execute_now">تنفيذ الآن</string>
+    <string name="mic_permission_needed">نحتاج إذن الميكروفون للاستماع لأوامرك الصوتية.</string>
+    <string name="mic_permission_grant">سماح</string>
+
+    <!-- Tasks Screen -->
+    <string name="tasks_screen_title">المهام والتذكيرات</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_today">اليوم</string>
+    <string name="filter_reminders">التذكيرات</string>
+    <string name="filter_completed">المكتملة</string>
+    <string name="dialog_add_task_title">مهمة أو تذكير جديد</string>
+    <string name="task_title_label">عنوان المهمة</string>
+    <string name="task_notes_label">ملاحظات (اختياري)</string>
+    <string name="task_is_reminder">تذكير بوقت محدد</string>
+    <string name="task_high_priority">أولوية عالية</string>
+    <string name="task_hour_label">الساعة (0–23)</string>
+    <string name="task_minute_label">الدقيقة (0–59)</string>
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="delete">حذف</string>
+    <string name="mark_done">تحديد كمكتملة</string>
+
+    <!-- History Screen -->
+    <string name="history_screen_title">السجل والأوامر الجاهزة</string>
+    <string name="tab_history">سجل الأوامر</string>
+    <string name="tab_examples">جرب قول…</string>
+    <string name="clear_history">مسح السجل</string>
+    <string name="empty_history_title">سجلك فارغ الآن</string>
+    <string name="empty_history_hint">كل أمر تنفذه أو نص يترجمه نديم أو بوست يكتبه سيظهر هنا.</string>
+    <string name="tap_to_run">اضغط لتجربة الأمر فوراً</string>
+</resources>
